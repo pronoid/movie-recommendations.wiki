@@ -1,0 +1,1 @@
+## The following diagram describes the basic architecture behind the site:
