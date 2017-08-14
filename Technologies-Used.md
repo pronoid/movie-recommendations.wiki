@@ -1,1 +1,15 @@
 ## The following technologies were used to create this site:
+- MongoDB
+- Express
+- AngularJS
+- nodejs
+- The Movie Database to view movies
+- Yeoman generator to generate boilerplate code
+- Bootstrap material for frontend design
+- pageres to take screenshots
+- jquery to create directives
+- passport-google for authentication
+- bcrypt and cookie parser for security and session info.
+- fontawesome icons
+- Google Lato and Monoton fonts
+- Heroku with mlab for deploying the site
