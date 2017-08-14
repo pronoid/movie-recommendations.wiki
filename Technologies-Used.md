@@ -4,7 +4,7 @@
 - AngularJS
 - nodejs
 - The Movie Database to view movies
-- Yeoman generator to generate boilerplate code
+- [Yeoman generator](http://yeoman.io/generators/) to generate boilerplate code
 - Bootstrap material for frontend design
 - pageres to take screenshots
 - jquery to create directives
