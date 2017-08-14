@@ -1,5 +1,5 @@
 ## The following diagram describes the basic architecture behind the site:
-![Project class diagram](https://)
+![Class diagram](https://github.com/pronoid/movie-recommendations/blob/master/public/project/wikiImages/class.png?raw=true)
 
 The main class objects are:
 - Movies
